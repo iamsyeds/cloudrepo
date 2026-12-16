@@ -1,0 +1,50 @@
+
+# 1. Navigate to repository
+cd C:\cloudrepo
+
+# 2. Check current branch
+git branch
+
+# 3. Check status
+git status
+
+# 4. Update main branch
+git checkout main
+git pull origin main
+
+# 5. Create feature branch
+git checkout -b feature/dev01
+
+# 6. Make code changes in VS Code
+
+# 7. Add all changes
+git add .
+
+# 8. Commit changes
+git commit -m "security group changes"
+
+# 9. Push feature branch
+git push -u origin feature/dev01
+
+# 10. CREATE PULL REQUEST ON GITHUB WEBSITE
+# Base: main
+# Compare: feature/dev01
+# Click Create pull request
+# Review changes
+# Click Merge pull request
+# Confirm merge
+
+# 11. Switch to main
+git checkout main
+
+# 12. Pull merged changes
+git pull origin main
+
+# 13. Verify status
+git status
+
+# 14. Delete local feature branch (optional)
+git branch -d feature/dev01
+
+# 15. Delete remote feature branch (optional)
+git push origin --delete feature/dev01
